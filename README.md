@@ -6,7 +6,9 @@ this is my step by step progress toward learning base
 
 - روز ۱: شروع کردم ✅
 
-**تعداد Commit فعلی:** 6
+- روز 2: شروع کردم ✅
+
+**تعداد Commit فعلی:** 8
 
 ---
-آخرین آپدیت: 2026/06/23
+آخرین آپدیت: 2026/06/24
