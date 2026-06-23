@@ -12,3 +12,4 @@ this is my step by step progress toward learning base
 
 ---
 آخرین آپدیت: 2026/06/24
+you need to get every role in discord for it
